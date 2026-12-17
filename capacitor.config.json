@@ -1,0 +1,11 @@
+{
+  "appId": "com.provolka.sim",
+  "appName": "Проволка",
+  "webDir": "www",
+  "backgroundColor": "#000000",
+  "ios": {
+    "contentInset": "never",
+    "allowsLinkPreview": false,
+    "scrollEnabled": false
+  }
+}
